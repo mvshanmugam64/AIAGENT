@@ -1,0 +1,129 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - button [ref=e5] [cursor=pointer]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: "[+]"
+        - generic [ref=e8]: Feedback
+    - iframe [ref=e9]:
+      - button "img Chat" [ref=f1e4] [cursor=pointer]:
+        - img "img" [ref=f1e5]
+        - generic [ref=f1e6]: Chat
+    - banner [ref=e10]:
+      - generic "Secure Checkout" [ref=e12]:
+        - button "Logo" [ref=e14] [cursor=pointer]:
+          - img "Logo" [ref=e16]
+        - generic:
+          - heading [level=4]
+        - img [ref=e20]
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e32]:
+          - img "product" [ref=e34]
+          - generic [ref=e36]:
+            - generic [ref=e37]: One of a Kind Bouquet | Local Florist Designed
+            - strong [ref=e39]:
+              - text: Added to Bag
+              - img [ref=e41]
+          - generic [ref=e44]:
+            - generic [ref=e46]:
+              - generic [ref=e47]: Price
+              - generic [ref=e48]: $89.99
+            - generic [ref=e50]:
+              - generic [ref=e51]: Date
+              - generic [ref=e52]: 10/18/25
+        - generic [ref=e53]:
+          - paragraph [ref=e55]:
+            - strong [ref=e56]: Make This Gift Extra Special
+          - paragraph [ref=e58]: Delivered with your gift
+          - generic [ref=e59]:
+            - generic [ref=e60] [cursor=pointer]:
+              - img "2060hb" [ref=e61]
+              - generic [ref=e62]:
+                - text: "Add On: One or Two Mylar Balloons"
+                - generic [ref=e64]: $5.99 - $11.99
+              - button "See Options" [ref=e65]:
+                - generic [ref=e66]: See Options
+            - generic [ref=e67] [cursor=pointer]:
+              - img "156676_hg" [ref=e68]
+              - generic [ref=e69]:
+                - text: Simply Chocolate® Belgium Chocolate
+                - generic [ref=e71]: $19.99
+              - button "Add To Bag" [ref=e72]:
+                - generic [ref=e73]: Add To Bag
+            - generic [ref=e74] [cursor=pointer]:
+              - img "2910" [ref=e75]
+              - generic [ref=e76]:
+                - text: Sweet Treats
+                - generic [ref=e78]: $14.99 - $19.99
+              - button "See Options" [ref=e79]:
+                - generic [ref=e80]: See Options
+            - generic [ref=e81] [cursor=pointer]:
+              - img "2920s" [ref=e82]
+              - generic [ref=e83]:
+                - text: Cuddly Plush
+                - generic [ref=e85]: $14.99 - $19.99
+              - button "See Options" [ref=e86]:
+                - generic [ref=e87]: See Options
+          - generic [ref=e88]:
+            - paragraph [ref=e90]:
+              - strong [ref=e91]: Customer Favorites - Shipped Separately
+            - paragraph [ref=e93]: No extra delivery fee when added to your order
+            - generic [ref=e94]:
+              - generic [ref=e95] [cursor=pointer]:
+                - img "149814_26" [ref=e96]
+                - text: Festive Fall Harvest Pretzels
+                - generic [ref=e98]: $29.99
+                - button "Add To Bag" [ref=e99]:
+                  - generic [ref=e101]: Add To Bag
+              - generic [ref=e102] [cursor=pointer]:
+                - img "163115_24" [ref=e103]
+                - text: Godiva® Gold Ballotin Chocolates Box - 18 piece
+                - generic [ref=e105]:
+                  - generic [ref=e106]: $59.99
+                  - generic [ref=e107]: $49.99
+                - button "Add To Bag" [ref=e108]:
+                  - generic [ref=e110]: Add To Bag
+              - generic [ref=e111] [cursor=pointer]:
+                - img "175278_25" [ref=e112]
+                - text: Enticing Fruit & Sweets Gift Box
+                - generic [ref=e114]: $39.99
+                - button "Add To Bag" [ref=e115]:
+                  - generic [ref=e117]: Add To Bag
+              - generic [ref=e118] [cursor=pointer]:
+                - img "mk0251" [ref=e119]
+                - text: Lavender Bath and Body Spa Gift Set Tub
+                - generic [ref=e121]:
+                  - generic [ref=e122]: $37.99
+                  - generic [ref=e123]: $29.99
+                - button "Add To Bag" [ref=e124]:
+                  - generic [ref=e126]: Add To Bag
+          - generic [ref=e127]:
+            - button "Continue Shopping" [ref=e128] [cursor=pointer]:
+              - generic [ref=e129]: Continue Shopping
+            - button "Checkout" [ref=e130] [cursor=pointer]:
+              - generic [ref=e131]: Checkout
+      - generic [ref=e133]:
+        - button "Continue Shopping" [ref=e134] [cursor=pointer]:
+          - generic [ref=e135]: Continue Shopping
+        - button "Checkout" [ref=e136] [cursor=pointer]:
+          - generic [ref=e137]: Checkout
+    - contentinfo [ref=e139]:
+      - generic [ref=e141]:
+        - link "Privacy Notice |" [ref=e142] [cursor=pointer]:
+          - /url: /About-Us-Privacy-Policy
+        - link "Terms of Use |" [ref=e143] [cursor=pointer]:
+          - /url: /About-Us-Terms-of-Use
+        - complementary "Open Cookie Preferences Modal" [ref=e144]:
+          - link "Cookie Preferences, opens a dedicated popup modal window" [ref=e145] [cursor=pointer]: Cookie Preferences |
+        - link "Accessibility Statement |" [ref=e146] [cursor=pointer]:
+          - /url: /About-Us-Terms-of-Use#accessibility-statement
+        - link "Site Map" [ref=e147] [cursor=pointer]:
+          - /url: /sitemap-1800flowers
+        - generic [ref=e148]: "- © 2025 1-800-Flowers.com, Inc."
+        - generic [ref=e149]: "- Jericho, NY"
+  - status [ref=e150]
+  - img [ref=e151]
+```
